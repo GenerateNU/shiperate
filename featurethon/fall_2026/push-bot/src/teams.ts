@@ -13,7 +13,7 @@ export const REPO_TEAMS: Record<string, Team> = {
   "boutline": { name: "Boutline", emoji: "🥊" },
   "inspirate-consulting": { name: "Inspirate Consulting", emoji: "💡" },
   "birdie-and-claire": { name: "Birdie & Claire", emoji: "🐦" },
-  "tomoji": { name: "Tomoji", emoji: "🍅" },
+  "tomoji": { name: "Tomoji", emoji: "🦶" },
   "website": INFRA,
   "finops": INFRA,
   "apportal": INFRA,
